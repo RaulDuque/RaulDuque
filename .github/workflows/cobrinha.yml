@@ -1,21 +1,25 @@
-name: Generate Datas
+name: Cobrinha de contribuições
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+  schedule: # a cada 12 horas
+    - cron: "0 */12 * * *"
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
-    name: Jobs to update datas
     runs-on: ubuntu-latest
     steps:
-      # Snake Animation
-      - uses: Platane/snk@master
-        id: snake-gif
+      - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: RaulDuque
-          svg_out_path: dist/github-contribution-grid-snake.svg
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#c1121f&color_dots=#ebedf0,#ffd9a0,#ff8c42,#d7263d,#7a1f4b
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#ffcf70&color_dots=#1b0e2b,#5a2a6e,#a33a6b,#d7263d,#ff8c42
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: crazy-max/ghaction-github-pages@v2.1.3
         with:
