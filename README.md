@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/raul-duque-953891220/"><img src="https://img.shields.io/badge/LinkedIn-2d1246?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/rauldetra/"><img src="https://img.shields.io/badge/Instagram-7a1f4b?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:raulgduque2009@gmail.com"><img src="https://img.shields.io/badge/Gmail-c1121f?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="mailto:contato.raulgduque@gmail.com"><img src="https://img.shields.io/badge/Gmail-c1121f?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
 ## 👋 Olá, eu sou o Raul
